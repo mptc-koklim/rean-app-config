@@ -1,19 +1,19 @@
 {
   "dev": {
     "minVersion": "1.0.0",
-    "latestVersion": "1.1.3",
+    "latestVersion": "1.1.4",
     "iosStoreUrl": "",
     "androidStoreUrl": "https://play.google.com/store/apps/details?id=kh.gov.rean.dev"
   },
   "uat": {
     "minVersion": "1.0.0",
-    "latestVersion": "1.1.3",
+    "latestVersion": "1.1.4",
     "iosStoreUrl": "",
     "androidStoreUrl": "https://play.google.com/store/apps/details?id=kh.gov.rean.uat"
   },
   "prod": {
     "minVersion": "1.0.0",
-    "latestVersion": "1.1.3",
+    "latestVersion": "1.1.4",
     "iosStoreUrl": "https://apps.apple.com/kh/app/ums-rean/id6742525939",
     "androidStoreUrl": "https://play.google.com/store/apps/details?id=kh.gov.rean"
   }
