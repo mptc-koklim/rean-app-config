@@ -13,7 +13,7 @@
   },
   "prod": {
     "minVersion": "1.1.4",
-    "latestVersion": "1.1.4",
+    "latestVersion": "1.1.5",
     "iosStoreUrl": "https://apps.apple.com/kh/app/ums-rean/id6742525939",
     "androidStoreUrl": "https://play.google.com/store/apps/details?id=kh.gov.rean"
   }
